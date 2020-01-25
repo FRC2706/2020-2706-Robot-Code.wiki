@@ -1,4 +1,3 @@
-# FluidConstants
 FluidConstants are 'constant' values initially declared at compile-time which can be updated over network tables at run-time. This is useful for values which you may want to change quickly without needing to re-deploy or SSH into your robot
 
 ---
