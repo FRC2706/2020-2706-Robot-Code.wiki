@@ -6,7 +6,6 @@ The top level page for operator controls, add content and subpages as needed:
 * [[Intake Control]]
 * [[Indexer Control]]
 
-***
 Stretch Goals:
 * [[Bling]]
 * [[Climb Control]]
