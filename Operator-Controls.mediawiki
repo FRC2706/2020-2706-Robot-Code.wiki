@@ -1,0 +1,8 @@
+The top level page for operator controls, add content and subpages as needed:
+* [[Drive Control]]
+* [[Arm Control]]
+* [[Shooter Control]]
+* [[Intake Control]]
+* [[Indexer Control]]
+* [[Bling]]
+* [[Climb Control]]
