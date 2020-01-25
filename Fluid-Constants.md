@@ -40,7 +40,7 @@ private void onUpdate(String oldVal, String newVal) {
 }
 
 // ...
-myFluidConstant.registerListener(myClass::onUpdate);
+myFluidConstant.registerListener(this::onUpdate);
 ```
 
 ---
