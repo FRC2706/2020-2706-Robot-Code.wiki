@@ -1,10 +1,10 @@
 The top level page for operator controls, add content and subpages as needed:
 * [[Robot code infrastructure]]
 * [[Drive Control]]
-* [[Arm Control]]
-* [[Shooter Control]]
-* [[Intake Control]]
-* [[Indexer Control]]
+* [[Arm Subsystem]]
+* [[Shooter Subsystem]]
+* [[Intake Subsystem]]
+* [[Indexer Subsystem]]
 
 Stretch Goals:
 * [[Bling]]
