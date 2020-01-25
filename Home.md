@@ -14,7 +14,7 @@ The robot capabilities from our [Design Spec](https://docs.google.com/document/d
 * [Use joysticks and/or other controllers to operate the robot](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator-Controls)
 * [Ability to manually align the robot to game elements within 5 seconds at 20 ft](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator-Controls)
 * [Investigate operator control sensitivity (with the intention to improve performance compared to previous years)](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator-Controls)
-* [Driver feedback]](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Driver-Feedback) (e.g. Shuffleboard, haptic (tactile) feedback)
+* [Driver feedback](https://github.com/FRC2706/2020-2706-Robot-Code/issues/22) (e.g. [Shuffleboard](https://github.com/FRC2706/2020-2706-Robot-Code/issues/9), haptic (tactile) feedback)
 * [Bling](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Bling-Subsystem) for signaling and/or prettiness
 * [Operator control for Arm](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Arm-Subsystem)
 * [Operator control for Intake](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Intake-Subsystem)
