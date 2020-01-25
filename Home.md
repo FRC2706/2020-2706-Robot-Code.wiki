@@ -7,7 +7,7 @@ The robot capabilities from our [Design Spec](https://docs.google.com/document/d
 * [Vision assisted alignment of robot to game elements (under 5% err)](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Vision-Subsystem)
 * [Logging for sensors, results, voltages, current, and statements](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Logging)
 * [The ability to retrieve logs after a match](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Logging)
-* [Drive and manipulate game elements autonomously](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Drive)
+* [Drive and manipulate game elements autonomously](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Drive-Control)
 * [Select from multiple autonomous modes](https://github.com/FRC2706/2020-2706-Robot-Code/issues/5)
 * [Live camera feed visible to the drivers with a delay under 1000 ms](https://github.com/FRC2706/2020-2706-Robot-Code/issues/10)
 ** Stretch goal: Under 500 ms
