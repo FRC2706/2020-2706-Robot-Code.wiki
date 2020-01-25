@@ -1,4 +1,4 @@
-* Update page with details
+# Update page with details
 
 Link to items in Kanban
 * [Vision Subsystem infrastructure](https://github.com/FRC2706/2020-2706-Robot-Code/issues/28)
