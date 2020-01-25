@@ -57,8 +57,8 @@ fcDouble.registerListener(this::fcDoubleUpdated);
 You can instead do:
 ```Java
 NetworkTable constantsTable = NetworkTableInstance.getDefault().getTable("constants");
-FluidConstant<Double> = new FluidConstant<>("fc-double", 0d)
-                            .registerToTable(constantsTable)
-                            .registerListener(this::fcDoubleUpdated); 
+FluidConstant<Double> fcDouble = new FluidConstant<>("fc-double", 0d)
+                      .registerToTable(constantsTable)
+                      .registerListener(this::fcDoubleUpdated); 
 ```
 This makes your code more readable and more organized.
