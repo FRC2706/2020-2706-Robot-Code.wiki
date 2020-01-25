@@ -11,15 +11,15 @@ The robot capabilities from our [Design Spec](https://docs.google.com/document/d
 * [Select from multiple autonomous modes](https://github.com/FRC2706/2020-2706-Robot-Code/issues/5)
 * [Live camera feed visible to the drivers with a delay under 1000 ms](https://github.com/FRC2706/2020-2706-Robot-Code/issues/10)
 ** Stretch goal: Under 500 ms
-* [Use joysticks and/or other controllers to operate the robot](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator Controls)
-* [Ability to manually align the robot to game elements within 5 seconds at 20 ft](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator Controls)
-* [Investigate operator control sensitivity (with the intention to improve performance compared to previous years)](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator Controls)
-* [Driver feedback]](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Driver Feedback) (e.g. Shuffleboard, haptic (tactile) feedback)
-* [Bling](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Bling Subsystem) for signaling and/or prettiness
-* [Operator control for Arm](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Arm Subsystem)
-* [Operator control for Intake](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Intake Subsystem)
-* [Operator control for Shooter](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Shooter Subsystem)
-* [Operator control for Indexer](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Indexer Subsystem)
+* [Use joysticks and/or other controllers to operate the robot](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator-Controls)
+* [Ability to manually align the robot to game elements within 5 seconds at 20 ft](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator-Controls)
+* [Investigate operator control sensitivity (with the intention to improve performance compared to previous years)](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Operator-Controls)
+* [Driver feedback]](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Driver-Feedback) (e.g. Shuffleboard, haptic (tactile) feedback)
+* [Bling](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Bling-Subsystem) for signaling and/or prettiness
+* [Operator control for Arm](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Arm-Subsystem)
+* [Operator control for Intake](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Intake-Subsystem)
+* [Operator control for Shooter](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Shooter-Subsystem)
+* [Operator control for Indexer](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Indexer-Subsystem)
 * Stretch goal: Operator control for Climb
 * Stretch goal: Operator control for Control panel rotation
 * Stretch goal: Operator control for Control Panel positional control (specific colour)
