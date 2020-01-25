@@ -4,7 +4,7 @@ This repo contains the robot software (RoboRio software) for the 2020 Infinite R
 
 # Robot Software Requirements
 The robot capabilities from our [Design Spec](https://docs.google.com/document/d/1E7a612ZAh6S1sw8XJ6c3d99iFMFfqAXRsUu_VGFIaNc/) that apply to roborio code are:
-* Vision assisted alignment of robot to game elements (under 5% err)
+* [Vision assisted alignment of robot to game elements (under 5% err)](Vision subsystem)
 * Logging for sensors, results, voltages, current, and statements
 * The ability to retrieve logs after a match
 * Drive and manipulate game elements autonomously
