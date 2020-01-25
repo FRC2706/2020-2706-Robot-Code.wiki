@@ -22,6 +22,10 @@ myFluidConstant.setValue("New value");                   // Set the current valu
 ```
 
 ---
+### Get or set the value of a FluidConstant (Over network tables)
+You can use any method of listing and modifying NetworkTables for this. If you have no idea what those are, you can use the FRC Outline Viewer that comes bundled with WPILib.
+
+---
 ### Register an action to run when the value is updated
 The parameter to this method accepts a `BiConsumer`. It is an anonymous 'lambda' function that can either be declared in-line with the rest of the code or as a method which accepts 2 arguments (Both the same as your constant type).
 ```Java
