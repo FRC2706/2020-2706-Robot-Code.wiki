@@ -21,8 +21,8 @@ The robot capabilities from our [Design Spec](https://docs.google.com/document/d
 * [Operator control for Shooter](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Shooter-Subsystem)
 * [Operator control for Indexer](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Indexer-Subsystem)
 * Stretch goal: [Operator control for Climb](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Climb-Control)
-* Stretch goal: [Operator control for Control panel Rotation](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Control-Panel-Control)
-* Stretch goal: [Operator control for Control Panel positional control (specific colour)](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Control-Panel-Control)
+* Stretch goal: [Operator control for Control panel Rotation](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Control-Panel-operation)
+* Stretch goal: [Operator control for Control Panel positional control (specific colour)](https://github.com/FRC2706/2020-2706-Robot-Code/wiki/Control-Panel-operation)
 ***
 
 
