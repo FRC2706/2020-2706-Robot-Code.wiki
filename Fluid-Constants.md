@@ -1,7 +1,9 @@
-FluidConstants are 'constant' values initially declared at compile-time which can be updated over network tables at run-time. This is useful for values which you may want to change quickly without needing to re-deploy or SSH into your robot
+FluidConstants are 'constant' values initially declared at compile-time which can be updated over network tables at run-time. This is useful for values which you may want to change quickly without needing to re-deploy or SSH into your robot.
+The FluidConstant class implements the `Supplier<T>` interface to allow abstraction to a supplier in cases where you only retrieve the current value. If your use case matches that, cast the variable to a Supplier so if anything about this class changes, your code will not break!
 
 ---
 ### Make a new FluidConstant
+Creates a new FluidConstant of type `String` with the name `network-table-name` and initial value `initialValue`
 ```Java
 FluidConstant<String> myFluidConstant = new FluidConstant<>("network-table-name", "initialValue");
 ```
@@ -19,6 +21,14 @@ myFluidConstant.registerToTable(constantsTable);
 String value = myFluidConstant.getValue();               // Gets the current value
 String initialValue = myFluidConstant.getInitialValue(); // Gets the value as defined at compile-time
 myFluidConstant.setValue("New value");                   // Set the current value
+```
+
+\- OR -  
+If you only plan on retreiving the values use this instead:
+```Java
+// Cast the fluid constant to a Supplier. This make your code unbreakable because Supplier will never change, but FluidConstant might!
+Supplier<String> myFluidConstantSupplier = myFluidConstant;
+myFluidConstantSupplier.get();
 ```
 
 ---
