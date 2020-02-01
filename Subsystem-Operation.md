@@ -7,8 +7,8 @@ SubsystemOperation operation = yourSubsystem.getOperationManager().createOperati
 ```
 
 The arguments used to create the operation are as follows:  
-`OPERATION_NAME`: This doesn't have to be a constant, but it's basically just a name for debugging.
-`SubsystemOperation.State.ALWAYS`: This represents when the operation is _applicable_. There are a couple of pre-made states, such as ALWAYS, TELEOP, AUTO, and TELEOP_AND_AUTO; which all are only active during the defined periods.
+`OPERATION_NAME`: This doesn't have to be a constant, but it's basically just a name for debugging.  
+`SubsystemOperation.State.ALWAYS`: This represents when the operation is _applicable_. There are a couple of pre-made states, such as ALWAYS, TELEOP, AUTO, and TELEOP_AND_AUTO; which all are only active during the defined periods.  
 `false`: The initial state of the operation.
 
 When you want to update an operation, just use
