@@ -1,6 +1,16 @@
-* Update page with design details
-Logging for sensors, results, voltages, current, and statements
-The ability to retrieve logs after a match
+So basically, to log you need to add these lines to your class.
 
-Link to items in Kanban
+make this variable:
+`
+private Logger logger = Logger.getLogger("SomeNameHere");
+`
+
+add this to the constructor:
+`
+logger.addHandler(Config.logFileHandler);
+`
+
+to see how its used, here's the javadoc:
+https://docs.oracle.com/javase/7/docs/api/java/util/logging/Logger.html
+
 [Logging](https://github.com/FRC2706/2020-2706-Robot-Code/issues/8)
