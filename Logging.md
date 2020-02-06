@@ -13,4 +13,6 @@ logger.addHandler(Config.logFileHandler);
 to see how its used, here's the javadoc:
 https://docs.oracle.com/javase/7/docs/api/java/util/logging/Logger.html
 
+the logs are stored on the roboRIO at /home/lvuser/logs/
+
 [Logging](https://github.com/FRC2706/2020-2706-Robot-Code/issues/8)
