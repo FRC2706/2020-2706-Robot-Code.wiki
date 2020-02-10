@@ -4,7 +4,7 @@
  - Do nothing for the full 15 seconds
  - Not typically used in actual competition but good for testing
 
-## Setting 2: Shoot in high goal, don't move
+## Setting 2: Shoot in high goal and cross initiation line
 ### Must be correctly positioned by the drive team
 **Minimum 4 points, maximum 12 points, 17 points if crossing initiation line**
  - Spin up the flywheel
@@ -13,7 +13,7 @@
  - Move X distance forward/backward
  - Do nothing for the rest of autonomous
 
-## Setting 3: Shoot in high goal, don't move
+## Setting 3: Shoot in high goal, but don't move
 ### Must be correctly positioned by the drive team
 **Minimum 4 points, maximum 12 points**
  - Spin up the flywheel
@@ -21,7 +21,7 @@
  - Shoot balls into outer port
  - Do nothing for the rest of autonomous
 
-## Setting 4: Shoot in high goal with `N` second delay, then move
+## Setting 4: Shoot in high goal with `N` second delay, then cross line
 ### Must be correctly positioned by the drive team
 **Minimum 4 points, maximum 12 points, 17 points if crossing initiation line**
  - Spin up the flywheel
