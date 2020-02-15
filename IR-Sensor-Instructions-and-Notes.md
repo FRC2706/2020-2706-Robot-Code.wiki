@@ -16,3 +16,5 @@ Voltage is converted into distance using the following formula:
 Distance = ((1/ ((Output/1000 + irXValue)/irSlopeValue) ) + irConstant
 
 Sensor output is in milivolts. irConstant is a rough guess "tweaker" value that tweaks the equation's result to be more accurate.
+
+Code outputs the IR_MAX_DISTANCE constant if the IR sensor is missing or unplugged.
