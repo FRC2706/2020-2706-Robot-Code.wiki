@@ -1,6 +1,6 @@
 Welcome to the Merge Robotics FRC Team 2706 2020-2706-Robot-Code wiki!
 
-This repo contains the robot software (RoboRio software) for the 2020 Infinite Recharge FRC Robot.
+This repo contains the robot software (RoboRio software) for the 2020 Infinite Recharge FRC Robot. The wiki is meant to capture investigation, analysis and software documentation. See [template](https://docs.google.com/document/d/1yA21zNQh31z1THF45gdJ3XXEMdJyRvJdj1Vx6dU6RnM/edit#heading=h.3as4poj) for format needed for the technical binder.
 
 # Robot Software Requirements Traceability
 The robot capabilities from our [Design Spec](https://docs.google.com/document/d/1E7a612ZAh6S1sw8XJ6c3d99iFMFfqAXRsUu_VGFIaNc/) that apply to roborio code are:
