@@ -1,7 +1,6 @@
 Before this can be used, please ssh into the robot with the username "admin". Go to /home/lvuser/ and run the commands:
 
-`mkdir logs`
-`chmod 777 logs`
+`mkdir logs; chmod 777 logs`
 
 So basically, to log you need to add these lines to your class.
 
